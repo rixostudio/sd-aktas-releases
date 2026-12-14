@@ -47,10 +47,6 @@
   fetch('https://cdn.jsdelivr.net/gh/rixostudio/sd-aktas-releases@main/version.json?t=' + Date.now(), {cache:'no-store'}).then(r => r.json()).then(v => {
     document.getElementById('ver').textContent = 'Versija ' + v.versionName + ' · Tik Android / Только Android';
   }).catch(() => {});
-  // Android telefone atsisiuntimas prasideda automatiškai
-  if (/Android/i.test(navigator.userAgent)) {
-    setTimeout(() => { location.href = 'https://cdn.jsdelivr.net/gh/rixostudio/sd-aktas-releases@main/Bleiras-Aktai.apk'; }, 800);
-  }
 </script>
 </body>
 </html>
