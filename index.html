@@ -30,7 +30,7 @@
   <h1>Bleiras Aktai</h1>
   <p class="sub">Priėmimo–perdavimo aktai vairuotojams<br>Акты приёма-передачи для водителей</p>
 
-  <a class="btn" href="Bleiras-Aktai.apk" download>⬇ Atsisiųsti / Скачать / Download</a>
+  <a class="btn" href="https://cdn.jsdelivr.net/gh/rixostudio/sd-aktas-releases@main/Bleiras-Aktai.apk">⬇ Atsisiųsti / Скачать / Download</a>
 
   <div class="langs">
     <p><b>LT</b> – Atsisiųskite failą ir jį atidarykite. Jei telefonas klausia – leiskite diegti iš šio šaltinio ir spauskite „Įdiegti“.</p>
@@ -44,12 +44,12 @@
   <p class="ver" id="ver">Tik Android telefonams · Только для Android</p>
 </main>
 <script>
-  fetch('version.json', {cache:'no-store'}).then(r => r.json()).then(v => {
+  fetch('https://cdn.jsdelivr.net/gh/rixostudio/sd-aktas-releases@main/version.json?t=' + Date.now(), {cache:'no-store'}).then(r => r.json()).then(v => {
     document.getElementById('ver').textContent = 'Versija ' + v.versionName + ' · Tik Android / Только Android';
   }).catch(() => {});
   // Android telefone atsisiuntimas prasideda automatiškai
   if (/Android/i.test(navigator.userAgent)) {
-    setTimeout(() => { location.href = 'Bleiras-Aktai.apk'; }, 800);
+    setTimeout(() => { location.href = 'https://cdn.jsdelivr.net/gh/rixostudio/sd-aktas-releases@main/Bleiras-Aktai.apk'; }, 800);
   }
 </script>
 </body>
