@@ -46,6 +46,8 @@
 <script>
   fetch('version.json?t=' + Date.now(), {cache:'no-store'}).then(r => r.json()).then(v => {
     document.getElementById('ver').textContent = 'Versija ' + v.versionName + ' · Tik Android / Только Android';
+    // Nuoroda su versijos numeriu – telefonas ir GitHub negali atiduoti senos kopijos
+    document.querySelector('a.btn').href = 'Bleiras-Aktai.apk?v=' + v.versionCode;
   }).catch(() => {});
 </script>
 </body>
